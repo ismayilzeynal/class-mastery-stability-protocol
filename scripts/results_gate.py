@@ -142,7 +142,8 @@ def main():
         ov = ex["misc"]["student_overlap"]
         L.append(f"- Student-ID overlap t12/t34: {ov['shared_ids']:,} of {ov['t34_users']:,} t34 users also appear in t12 (t12 total {ov['t12_users']:,}) - replication arm is a disjoint ITEM family, NOT a disjoint student population")
         cc12, cc34 = ex["cascade_coverage"]["t12"], ex["cascade_coverage"]["t34"]
-        L.append(f"- Selection cascade t12: {cc12['classes_total']:,} classes / {cc12['answers_total']:,} answers -> solid {cc12['classes_solid']:,} classes / {cc12['answers_solid']:,} answers; "
+        L.append(f"- Selection cascade t12: {cc12['classes_total']:,} classes / {cc12['answers_total']:,} answers -> solid {cc12['classes_solid']:,} classes / {cc12['answers_solid']:,} answers "
+                 f"({cc12['answers_solid']/cc12['answers_total']:.1%}); t34 cascade: {cc34['classes_total']} groups -> solid {cc34['classes_solid']}; "
                  f"solid classes within 10-40 students: {cc12['solid_share_10_40_students']:.1%}; raw group-size median 9 (IQR 3-20)")
         L.append(f"- Coverage t12: cells >=25: {cc12['cells_pct_ge25']:.1%}, >=46: {cc12['cells_pct_ge46']:.1%}, >=100: {cc12['cells_pct_ge100']:.1%}; classes with >=5 cells >=100: {cc12['classes_pct_ge5cells_ge100']:.1%}")
         L.append(f"- Coverage t34: cells >=25: {cc34['cells_pct_ge25']:.1%}, >=46: {cc34['cells_pct_ge46']:.1%}, >=100: {cc34['cells_pct_ge100']:.1%}; classes with >=5 cells >=100: {cc34['classes_pct_ge5cells_ge100']:.1%}")

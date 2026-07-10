@@ -65,7 +65,7 @@
 - SB prophecy cross-check (Design A): 10->20 pred 0.673 obs 0.654 (over 0.019); 50->100 pred 0.895 obs 0.878 (over 0.017)
 - H3 ratio under Design B: 1.117 [1.065, 1.172]
 - Student-ID overlap t12/t34: 4,918 of 4,918 t34 users also appear in t12 (t12 total 118,971) - replication arm is a disjoint ITEM family, NOT a disjoint student population
-- Selection cascade t12: 11,838 classes / 15,867,850 answers -> solid 5,162 classes / 14,528,999 answers; solid classes within 10-40 students: 98.2%; raw group-size median 9 (IQR 3-20)
+- Selection cascade t12: 11,838 classes / 15,867,850 answers -> solid 5,162 classes / 14,528,999 answers (91.6%); t34 cascade: 370 groups -> solid 232; solid classes within 10-40 students: 98.2%; raw group-size median 9 (IQR 3-20)
 - Coverage t12: cells >=25: 51.9%, >=46: 33.8%, >=100: 16.0%; classes with >=5 cells >=100: 49.9%
 - Coverage t34: cells >=25: 70.3%, >=46: 59.8%, >=100: 43.3%; classes with >=5 cells >=100: 84.1%
 - Undefined halves share (E2B): k=10: 38.7%, k=26: 5.3%, k=100: 0.12% (k=5: 100% by the >=3-per-side rule)
