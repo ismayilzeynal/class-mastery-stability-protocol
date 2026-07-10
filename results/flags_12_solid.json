@@ -1,0 +1,72 @@
+{
+ "5": {
+  "flip_share_mean": NaN,
+  "flip_share_ci": [
+   NaN,
+   NaN
+  ],
+  "jaccard3_mean": NaN,
+  "kendall_tau_mean": null,
+  "eligible_classes_mean": 0.0
+ },
+ "10": {
+  "flip_share_mean": 0.8705020324878104,
+  "flip_share_ci": [
+   0.8616571590102499,
+   0.8673393989885003
+  ],
+  "jaccard3_mean": 0.21626712116912616,
+  "kendall_tau_mean": 0.12707988549596594,
+  "eligible_classes_mean": 5069.0
+ },
+ "20": {
+  "flip_share_mean": 0.8559607740160492,
+  "flip_share_ci": [
+   0.849636680224758,
+   0.8573164795725335
+  ],
+  "jaccard3_mean": 0.2441256035005904,
+  "kendall_tau_mean": 0.16484488593101804,
+  "eligible_classes_mean": 4621.0
+ },
+ "26": {
+  "flip_share_mean": 0.8372650807853027,
+  "flip_share_ci": [
+   0.8313544278873033,
+   0.8401390736803894
+  ],
+  "jaccard3_mean": 0.2702697245662258,
+  "kendall_tau_mean": 0.17815483618641922,
+  "eligible_classes_mean": 4223.0
+ },
+ "30": {
+  "flip_share_mean": 0.8252237484134269,
+  "flip_share_ci": [
+   0.8186672688223104,
+   0.8281614580315168
+  ],
+  "jaccard3_mean": 0.28533892738350003,
+  "kendall_tau_mean": 0.18761544546754366,
+  "eligible_classes_mean": 3927.0
+ },
+ "50": {
+  "flip_share_mean": 0.7799945331356389,
+  "flip_share_ci": [
+   0.7726781427894825,
+   0.7857955314933929
+  ],
+  "jaccard3_mean": 0.3450128484005447,
+  "kendall_tau_mean": 0.2395811782395001,
+  "eligible_classes_mean": 2576.0
+ },
+ "100": {
+  "flip_share_mean": 0.7057254869608627,
+  "flip_share_ci": [
+   0.6930457982300439,
+   0.719455054902318
+  ],
+  "jaccard3_mean": 0.4176028336582472,
+  "kendall_tau_mean": 0.322807284681894,
+  "eligible_classes_mean": 963.0
+ }
+}

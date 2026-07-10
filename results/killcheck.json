@@ -1,0 +1,29 @@
+{
+ "answers_total": 15867850,
+ "answers_with_group": 15867850,
+ "share_with_group": 1.0,
+ "n_groups": 11838,
+ "class_size_median": 9.0,
+ "class_size_p25_p75": [
+  3.0,
+  20.0
+ ],
+ "answers_per_class_median": 444.0,
+ "classes_ge10students_ge200answers": 5691,
+ "classes_ge10students_ge500answers": 5162,
+ "classes_ge15students_ge500answers": 4136,
+ "classes_ge10students_ge1000answers": 3839,
+ "classes_ge20students_ge1000answers": 2741,
+ "questions_total": 27613,
+ "questions_with_lvl3": 27523,
+ "n_lvl2_subjects": 69,
+ "n_lvl3_subjects": 308,
+ "solid_classes": 5162,
+ "class_topic_cells": 244626,
+ "cells_ge20_answers": 144191,
+ "cells_ge50_answers": 77067,
+ "median_topics_ge20_per_solid_class": 21.0,
+ "classes_with_ge5_topics_ge20": 5074,
+ "t34_n_groups": 370,
+ "t34_classes_ge10students_ge500answers": 232
+}
